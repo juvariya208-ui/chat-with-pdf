@@ -183,7 +183,7 @@ Notes:
 
 Question: {question}"""
     try:
-       ai = Groq(api_key=st.secrets["GROQ_API_KEY"])
+        ai = Groq(api_key=st.secrets["GROQ_API_KEY"])
         response = ai.chat.completions.create(
             model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
@@ -302,4 +302,6 @@ if question:
 
 st.markdown('<div class="foot">Read → Cut → Store → Search → Ask · Built with RAG by Error Makes Clever</div>',
             unsafe_allow_html=True)
+
+
 
